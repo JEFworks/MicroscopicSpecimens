@@ -1,6 +1,6 @@
 ---
 title: "Exhibition Butterfly Scales"
-description: "Exhibition mount of arranged butterfly scales. Shot with incident lighting."
+description: "Exhibition mount of arranged butterfly scales. Photographed with incident lighting."
 category: "Exhibition Mounts"
 cover: "assets/images/exhibitionbutterflyscales_macro.jpg"
 alt: "Microscopy Slide - Exhibition Butterfly Scales"

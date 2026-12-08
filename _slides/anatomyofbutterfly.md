@@ -1,7 +1,7 @@
 ---
 title: "Anatomy of Butterfly"
 description: "Butterfly species Argynnis niobe (Niobe fritillary). Slide prepared by Edmund Wheeler."
-category: "Insects"
+category: "Zoology"
 cover: "assets/images/anatomyofbutterfly_macro.jpg"
 alt: "Victorian Slide - Anatomy of Butterfly prepared by Edmund Wheeler"
 details:
