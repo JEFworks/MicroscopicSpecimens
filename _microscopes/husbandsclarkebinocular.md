@@ -11,11 +11,11 @@ details:
   Restored: "Reassembled by Jean in 2025"
 images:
   - src: "assets/microscopes/vintagebrassmicroscope_2.jpg"
-    caption: "Building a Vintage Brass Microscope"
+    caption: "Building a Vintage Brass Microscope part 1"
   - src: "assets/microscopes/vintagebrassmicroscope_3.jpg"
-    caption: "Building a Vintage Brass Microscope"
+    caption: "Building a Vintage Brass Microscope part 2"
   - src: "assets/microscopes/vintagebrassmicroscope_4.jpg"
-    caption: "Building a Vintage Brass Microscope"
+    caption: "Building a Vintage Brass Microscope part 3"
 ---
 
 This antique brass microscope was manufactured by [Husbands and Clarke of Bristol](http://microscopist.net/HusbandsH.html) in the 1800s. It was acquired in parts from Historical Technology Inc. by Joe in 1978, and reassembled by Jean in 2025.
